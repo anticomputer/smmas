@@ -1,6 +1,6 @@
 # smmas
 
-**s**udo **m**ake **m**e **a** **s**andwich — edit the **last assistant response**
+**s**udo **m**ake **m**e **a** **s**andwich ([xkcd #149](https://xkcd.com/149/)) — edit the **last assistant response**
 of an active GitHub Copilot CLI session, so the next turn sees your edited text
 instead of the model's original output.
 
